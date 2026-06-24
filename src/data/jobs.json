@@ -1,0 +1,24 @@
+ [
+  {
+    "id": 1,
+    "title": "Software Engineer",
+    "company": "TechCorp",
+    "location": "Chennai",
+    "role": "Developer",
+    "experience": "Fresher",
+    "description": "Work on backend APIs and cloud services.",
+    "apply_link": "https://techcorp.com/careers/123"
+  },
+  {
+    "id": 2,
+    "title": "Data Analyst",
+    "company": "DataWorks",
+    "location": "Bangalore",
+    "role": "Analyst",
+    "experience": "1-3 years",
+    "description": "Analyze datasets and generate insights.",
+    "apply_link": "https://dataworks.com/jobs/456"
+  }
+]
+
+ 
